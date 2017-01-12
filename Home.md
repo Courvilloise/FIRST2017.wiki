@@ -1,1 +1,2 @@
-# Bienvenue sur le Wiki du projet FIRST 2017 de l'école secondaire de la Couvrilloise
+# Bienvenue sur le Wiki du projet FIRST 2017 
+École secondaire de la Couvrilloise

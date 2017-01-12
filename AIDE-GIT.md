@@ -1,0 +1,14 @@
+## Installer GIT sur votre PC
+
+Vous pouvez installer l'utilitaire GIT pour Windows ici: [https://git-scm.com/download/win](https://git-scm.com/download/win).
+Une fois l'installation effectuée, vous pouvez créer un répertoire qui va contenir le projet FIRST2017. Par exemple sur votre disque dur "C:\Courvilloise".
+Vous pouvez maintenant ouvrir une fenêtre ligne de commande en appuyant sur la _**TOUCHE WINDOWS + R**_ et tappez **_cmd_** puis _**ENTER**_. Allez ensuite dans le répertoire en question via la commande _**cd\Courvilloise**_.
+
+### Initialiser GIT
+Voici quelques commandes qui permettront à GIT de vous identifier.
+
+```
+git config --global user.name "VOTRE NOM"
+git config --global user.email "VOTRE COURRIEL"
+```
+

@@ -12,3 +12,17 @@ git config --global user.name "VOTRE NOM"
 git config --global user.email "VOTRE COURRIEL"
 ```
 
+### Configurer votre répertoire pour GIT
+Vous devez maintenant préparer le répertoire à gérer les fichiers avec GIT. Pour cela il faut lancer la commande suivante qui va créer un répertoire invisible contenant l'information de GIT (.git).
+
+```
+git init
+```
+
+### Connecter votre répertoire local avec le dépôt distant
+Vous pouvez maintenant connecter le projet FIRST2017 avec votre répertoire local en tappant la commande suivante qui va créer un dossier FIRST2017 et télécharger le contenu.
+
+```
+git clone https://github.com/Courvilloise/FIRST2017
+```
+

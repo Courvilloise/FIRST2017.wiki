@@ -1,5 +1,7 @@
 ## COMMANDES DE BASE
 
+Il existe beaucoup de documentation sur Internet et plusieurs tutoriaux GIT (ex: [http://rogerdudler.github.io/git-guide/](http://rogerdudler.github.io/git-guide/)). Cependant, voici un rappel des commandes principales.
+
 ### Voir le status du répertoire local
 ```
 git status 

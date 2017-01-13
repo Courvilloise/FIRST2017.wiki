@@ -1,3 +1,25 @@
+## COMMANDES DE BASE
+
+### Voir le status du répertoire local
+```
+git status 
+```
+
+### Ajouter un fichier dans la liste de changement
+```
+git add NOM_DU_FICHIER
+```
+
+### Soumettre la liste de changement en local avec une description détaillant le changement
+```
+git commit -m "mon texte qui explique le changement"
+```
+
+### Soumettre les changements locaux à distance
+```
+git push -u origin master
+```
+
 ## INSTALLER GIT SUR WINDOWS
 
 Vous pouvez installer l'utilitaire GIT pour Windows ici: [https://git-scm.com/download/win](https://git-scm.com/download/win).
@@ -25,24 +47,4 @@ Vous pouvez maintenant connecter le projet FIRST2017 avec votre répertoire loca
 ```
 git clone https://github.com/Courvilloise/FIRST2017
 ```
-# COMMANDES DE BASE
 
-### Voir le status du répertoire local
-```
-git status 
-```
-
-### Ajouter un fichier dans la liste de changement
-```
-git add NOM_DU_FICHIER
-```
-
-### Soumettre la liste de changement en local avec une description détaillant le changement
-```
-git commit -m "mon texte qui explique le changement"
-```
-
-### Soumettre les changements locaux à distance
-```
-git push -u origin master
-```

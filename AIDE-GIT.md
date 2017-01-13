@@ -9,6 +9,10 @@ git status
 ```
 git add NOM_DU_FICHIER
 ```
+### Ajouter tous les fichiers dans la liste de changement
+```
+git add *
+```
 
 ### Soumettre la liste de changement en local avec une description détaillant le changement
 ```
@@ -19,6 +23,12 @@ git commit -m "mon texte qui explique le changement"
 ```
 git push -u origin master
 ```
+
+### Chercher tous les changements à distance
+```
+git pull
+```
+
 
 ## INSTALLER GIT SUR WINDOWS
 
